@@ -37,10 +37,11 @@ models/
 # IDE
 .vscode/
 .idea/
-.claude/
-CLAUDE.md
 *.swp
 *.swo
+
+# Archive
+Archive/
 
 # OS
 .DS_Store
